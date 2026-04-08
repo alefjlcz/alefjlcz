@@ -6,10 +6,6 @@ Sou estudante de Análise e Desenvolvimento de Sistemas e DEV para soluções pr
 *  Trabalho principalmente com **React Native, Python, JavaScript e HTML**.
 *  Tenho experiência na criação de aplicativos mobile do zero e estruturação de sites.
 
-## Projetos em Destaque
-
-Aqui estão alguns projetos que desenvolvi e dos quais me orgulho:
-
 ## 💻 Linguagens e Tecnologias
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
